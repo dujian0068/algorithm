@@ -1,6 +1,6 @@
 package cn.bmilk.hot100;
 
-public class Hotr23_reverseList {
+public class Hot23_reverseList {
     public ListNode reverseList(ListNode head) {
         if(head == null || head.next == null){
             return head;
