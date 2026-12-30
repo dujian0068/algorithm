@@ -1,6 +1,6 @@
 package cn.bmilk.hot100;
 
-public class Hot59_CanJum {
+public class Hot59_CanJump {
 
     public boolean canJump(int[] nums) {
         boolean[] dead = new boolean[nums.length];
